@@ -1,0 +1,24 @@
+🔬 SIMPLIFIED SYNTHETIC ECG DATASET
+==================================================
+
+Generated: 2025-10-05 01:15:21
+Image size: (224, 224)
+Samples per class: 300
+Total samples: 1200
+
+CLASSES:
+--------------------
+- Normal: 300 images
+- Myocardial_Infarction: 300 images
+- Abnormal_Heartbeat: 300 images
+- History_MI: 300 images
+
+PATTERN CHARACTERISTICS:
+------------------------------
+• Normal: Regular rhythm, normal P-QRS-T waves
+• MI: ST elevation, deep Q waves, inverted T waves
+• Abnormal: Irregular rhythm, wide QRS, PVCs
+• History MI: Persistent Q waves, flat T waves
+
+This simplified dataset provides distinguishable
+ECG patterns for effective model training.
